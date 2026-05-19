@@ -2,13 +2,13 @@
 
 
 ## Team: Funcionaba Ayer (Si Jalo)
-| Name | Student ID |
-|---|---|
-| David Alejandro Soni Cuevas | A01571777 |
-| David Gilberto Lomelí Leal | A01571193 |
-| Irving David Ornelas García | A00839065 |
-| Abraham de Jesús Maldonado Mata | A00838581 |
-| Carla Elizabeth Regalado Luna | A00837070 |
+| Name | Student ID | Role |
+|---|---|---|
+| David Alejandro Soni Cuevas | A01571777 | Optimal Predictive Controller and Numerical Optimization |
+| David Gilberto Lomelí Leal | A01571193 | Hardware Integration, Actuation, and Nonlinear Filters |
+| Irving David Ornelas García | A00839065 | Kinematic Modeling and State-Space |
+| Abraham de Jesús Maldonado Mata | A00838581 | Perception Engineer and Classical Computer Vision |
+| Carla Elizabeth Regalado Luna | A00837070 | DevOps, QA, and Experimental Data Analyst |
 
 Image-Based Visual-Servoing (IBVS) Model Predictive Control (MPC) implementation for Puzzlebot.
 
@@ -33,7 +33,7 @@ The primary repository for this project is available at https://github.com/SoniD
 
 **Requirements**
 
-- ROS 2 (ROS 2 launch files are Python-based)
+- ROS 2 Humble (ROS 2 launch files are Python-based)
 - Python 3.8+
 - Common Python packages: numpy, opencv-python, pyyaml (see `setup.py` for full list)
 - Install ROS packages and system deps required by your ROS 2 distribution
